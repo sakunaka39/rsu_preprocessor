@@ -1,0 +1,14 @@
+<launch>
+    <node pkg="rsu_preprocessor" exec="v2x_sender" name="v2x_sender_node" output="screen"/>
+    <!-- <node pkg="rsu_preprocessor" exec="rsu_localization" name="rsu_localization" output="screen"> -->
+    <node pkg="rsu_preprocessor" exec="rsu_pose_publisher" name="rsu_pose_publisher" output="screen">
+        <param name="x" value="-138.5"/>
+        <param name="y" value="-25.9"/>
+        <param name="z" value="0.0"/>
+        <param name="roll" value="0.0"/>
+        <param name="pitch" value="0.0"/>
+        <param name="yaw" value="147.0"/>
+    </node>
+    <node pkg="rsu_preprocessor" exec="sensor_tf_broadcaster" name="sensor_tf_broadcaster" output="screen"/>
+    <node pkg="rsu_preprocessor" exec="rsu_pose_marker" name="rsu_pose_publisher" output="screen"/>
+</launch>
